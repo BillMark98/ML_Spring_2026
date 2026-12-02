@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Nested standalone repository (has its own .git) - not part of this project
+ML_from_Scratch/
